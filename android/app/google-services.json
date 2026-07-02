@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "795978271151",
+    "project_id": "chatconnect-e0604",
+    "storage_bucket": "chatconnect-e0604.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:795978271151:android:d9d896bd4778a54067075a",
+        "android_client_info": {
+          "package_name": "com.example.chatconnect_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPY1P0uzQDrahqXMPDMrDPo2wSTAVrnsI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
